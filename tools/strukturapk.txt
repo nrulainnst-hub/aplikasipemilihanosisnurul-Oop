@@ -1,0 +1,159 @@
+--TREEDIAGRAM OOP
+apkpemilihanosisnurul/
+│
+├── index.php
+├── koneksi.php
+├── composer.json
+│
+├── tools/
+│   ├── strukturdb.sql
+│   └── strukturapk.txt
+│
+├── src/
+│   ├── helper.php
+│   ├── session.php
+|   |
+│   ├── Models/
+│   │   ├── User.php
+│   │   ├── Siswa.php
+│   │   ├── Guru.php
+│   │   ├── Kandidat.php
+│   │   ├── Kategori.php
+│   │   ├── Pemilihan.php
+│   │   └── DetailPemilihan.php
+│   │
+│   └── Controllers/
+│       ├── LandingController.php
+│       ├── AuthController.php
+│       ├── DashboardController.php
+│       ├── UserController.php
+│       ├── SiswaController.php
+│       ├── GuruController.php
+│       ├── KandidatController.php
+│       ├── KategoriController.php
+│       ├── PemilihanController.php
+│       ├── DetailPemilihanController.php
+│       └── HasilPemilihanController.php
+│
+├── views/
+│   │
+│   ├── component/
+│   │   ├── landing/
+│   │   │   ├── navbar.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── user/
+│   │   │   ├── navbar.php
+│   │   │   ├── sidebaradmin.php
+│   │   │   ├── sidebarpetugas.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── siswa/
+│   │   │   ├── navbar.php
+│   │   │   ├── sidebar.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── guru/
+│   │   │   ├── navbar.php
+│   │   │   ├── sidebar.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── header.php
+│   │   └── footerjs.php
+│   │
+│   ├── Landing/
+│   │   ├── home.php
+│   │   ├── kandidat.php
+│   │   ├── detailkandidat.php
+│   │   ├── kategori.php
+│   │   ├── detailkategori.php
+│   │   ├── tentang.php
+│   │   └── kontak.php
+│   │
+│   ├── Auth/
+│   │   ├── loginuser.php
+│   │   ├── loginpemilih/
+│   │   │   ├── loginsiswa.php
+│   │   │   └── loginguru.php
+│   │   ├── registersiswa.php
+│   │   └── registerguru.php
+│   │
+│   ├── Dashboard/
+│   │   ├── dashboardadmin.php
+│   │   ├── dashboardpetugas.php
+│   │   └── dashboardpemilih.php
+│   │
+│   ├── User/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Siswa/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Guru/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Kandidat/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Kategori/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── Pemilihan/
+│   │   ├── index.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── DetailPemilihan/
+│   │   ├── index.php
+│   │   ├── create.php
+│   │   ├── edit.php
+│   │   └── show.php
+│   │
+│   ├── HasilPemilihan/
+│   │   └── index.php
+│   │
+│   └── Errors/
+│       ├── 403.php
+│       ├── 404.php
+│       └── 500.php
+│
+├── assets/
+│   ├── css/
+│   │   └── alt/
+│   │       ├── adminlte.css
+│   │       ├── adminlte.css.map
+│   │       ├── adminlte.min.css
+│   │       └── adminlte.min.css.map
+│   │
+│   ├── js/
+│   ├── plugins/
+│   │
+│   └── images/
+│       ├── slider/
+│       ├── kandidat/
+│       │   ├── ridho1.jpg
+│       │   ├── kayla2.jpg
+│       │   ├── amanda3.jpg
+│       │   ├── juwanda4.jpg
+│       │   ├── azkia5.jpg
+│       │   └── habibi6.jpg
+│       │
+│       └── user/
+│
+└── vendor/
+
